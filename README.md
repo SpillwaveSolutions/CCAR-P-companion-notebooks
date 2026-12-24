@@ -9,7 +9,7 @@ The exercises run on your own computer. They need no account, API key or cloud s
 | Lesson | What you practice | Read, watch or listen |
 | --- | --- | --- |
 | [0.1 · Professional Is Not a Harder Foundations Exam](notebooks/lesson-0.1-professional-is-not-a-harder-foundations-exam.ipynb) | See what the Professional exam adds to the Foundations exam, check what you already know and set a pace for each question. | [Article](https://rickhigh.substack.com/p/anthropic-claude-certified-architect) · [Video](https://youtu.be/sgqCb1lvHXw) · [Podcast](https://rickhigh.substack.com/p/module-0-lesson-1-anthropic-claude) |
-| [0.2 · Seventy Items, Sixty Scored, One Scaled Score](notebooks/lesson-0.2-seventy-items-sixty-scored-one-scaled-score.ipynb) | Read a score report, see why strong subject results do not change a failing total, and plan 120 minutes for 70 questions. | Coming soon |
+| [0.2 · Seventy Items, Sixty Scored, One Scaled Score](notebooks/lesson-0.2-seventy-items-sixty-scored-one-scaled-score.ipynb) | Read a score report, see why strong subject results do not change a failing total, and plan 120 minutes for 70 questions. | [Article](https://rickhigh.substack.com/p/anthropic-claude-certified-architect-21c) · [Video](https://rickhigh.substack.com/p/the-720-myth-anthropic-claude-certified) · [Podcast](https://rickhigh.substack.com/p/module-0-lesson-2-anthropic-certified) |
 | [0.3 · Study by Weight, Not by Comfort](notebooks/lesson-0.3-study-by-weight-not-by-comfort.ipynb) | Rate yourself on the 39 exam objectives and turn the ratings into a study schedule. | Coming soon |
 
 Select a notebook to read it on GitHub with its saved results. To change an example and run it again, follow the [setup steps](#run-the-notebooks).
