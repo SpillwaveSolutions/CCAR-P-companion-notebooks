@@ -6,11 +6,24 @@ The exercises run on your own computer. They need no account, API key or cloud s
 
 ## Notebooks
 
+### Module 0: Orientation
+
 | Lesson | What you practice | Read, watch or listen |
 | --- | --- | --- |
 | [0.1 · Professional Is Not a Harder Foundations Exam](notebooks/lesson-0.1-professional-is-not-a-harder-foundations-exam.ipynb) | See what the Professional exam adds to the Foundations exam, check what you already know and set a pace for each question. | [Article](https://rickhigh.substack.com/p/anthropic-claude-certified-architect) · [Video](https://youtu.be/sgqCb1lvHXw) · [Podcast](https://rickhigh.substack.com/p/module-0-lesson-1-anthropic-claude) |
 | [0.2 · Seventy Items, Sixty Scored, One Scaled Score](notebooks/lesson-0.2-seventy-items-sixty-scored-one-scaled-score.ipynb) | Read a score report, see why strong subject results do not change a failing total, and plan 120 minutes for 70 questions. | [Article](https://rickhigh.substack.com/p/anthropic-claude-certified-architect-21c) · [Video](https://rickhigh.substack.com/p/the-720-myth-anthropic-claude-certified) · [Podcast](https://rickhigh.substack.com/p/module-0-lesson-2-anthropic-certified) |
 | [0.3 · Study by Weight, Not by Comfort](notebooks/lesson-0.3-study-by-weight-not-by-comfort.ipynb) | Rate yourself on the 39 exam objectives and turn the ratings into a study schedule. | Coming soon |
+
+### Module 1: Domain 1, Solution Design and Architecture
+
+| Lesson | What you practice | Read, watch or listen |
+| --- | --- | --- |
+| [1.1 · Task Delegation Between Claude and Humans](notebooks/lesson-1.1-task-delegation-between-claude-and-humans.ipynb) | Decide which claims-processing steps Claude can do alone, which need human review and who may send a denial. | Coming soon |
+| [1.2 · End-to-End Architecture Evaluation](notebooks/lesson-1.2-end-to-end-architecture-evaluation.ipynb) | Compare capacity limits in one unit, find the component that fails first, and trace where private tenant data can leak. | Coming soon |
+| [1.3 · Architectural Pattern Selection](notebooks/lesson-1.3-architectural-pattern-selection.ipynb) | Choose between a workflow, an agent, a single Claude call and Skills, and keep required checks in code. | Coming soon |
+| [1.4 · Orchestrator and Subagent Decomposition](notebooks/lesson-1.4-orchestrator-and-subagent-decomposition.ipynb) | Check that subagent assignments cover every task, then recover from a failure without repeating finished work. | Coming soon |
+| [1.5 · Value-Based Architectural Decisions](notebooks/lesson-1.5-value-based-architectural-decisions.ipynb) | Compare designs on total cost and deadlines, and find which limit changes the decision. | Coming soon |
+| [1.6 · Deployment Surface and Agent Runtime Selection](notebooks/lesson-1.6-deployment-surface-and-agent-runtime-selection.ipynb) | Choose where to run Claude and which software manages conversations when data must stay in the European Union. | Coming soon |
 
 Select a notebook to read it on GitHub with its saved results. To change an example and run it again, follow the [setup steps](#run-the-notebooks).
 
@@ -18,9 +31,9 @@ New to the exam? Work through the notebooks in order. You can also start with an
 
 ## Where these notebooks come from
 
-[Spillwave Solutions](https://github.com/SpillwaveSolutions) is writing the study guide and publishing its lessons on [Substack](https://rickhigh.substack.com). The article explains the topic, and the notebook lets you work through the examples yourself. Some lessons also have a video or a podcast episode. The table above links to each one when it is out. Some Substack posts need a subscription. The notebooks here do not.
+[Spillwave Solutions](https://github.com/SpillwaveSolutions) is writing the study guide and publishing its lessons on [Substack](https://rickhigh.substack.com). The article explains the topic, and the notebook lets you work through the examples yourself. Some lessons also have a video or a podcast episode. The tables above link to each one when it is out. Some Substack posts need a subscription. The notebooks here do not.
 
-The guide has 46 lessons in nine parts, numbered 0 to 8. Part 0 is the orientation: what the exam asks, how it is scored and how to plan your study. This repository has the notebooks for the parts released to date. Some notebooks mention a later lesson, such as Lesson 1.6. If it is not in the table, its notebook is not here yet, and you can finish the current exercise without it.
+The guide has 46 lessons in nine modules, numbered 0 to 8. Module 0 is the orientation: what the exam asks, how it is scored and how to plan your study. Modules 1 to 7 each cover the exam domain with the same number. Module 8 has a capstone and a practice exam. This repository has the notebooks for the modules released to date. Some notebooks mention a later lesson. If it is not in the tables, its notebook is not here yet, and you can finish the current exercise without it.
 
 **These notebooks are drafts.** They will change as readers find problems and as the exam changes.
 
