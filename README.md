@@ -2,7 +2,7 @@
 
 These Python notebooks go with a study guide for the Claude Certified Architect – Professional exam (CCAR-P), Anthropic's certification for people who design and run systems built on Claude. Each notebook belongs to one lesson of the guide. It gives you a situation, asks you to predict a result, then runs a short example so you can check your reasoning.
 
-The exercises run on your own computer. They need no account, API key or cloud service, and they never call Claude.
+The exercises run on your own computer with saved results. They need no account, API key or cloud service. The Lesson 1.2 notebook ends with real code for the Claude API and the Claude Agent SDK. If you want that part to call Claude, [add your own API key](#call-claude-yourself).
 
 ## Notebooks
 
@@ -71,6 +71,17 @@ You can change other numbers too, but many cells check their results against the
 If you prefer Visual Studio Code, install its Python and Jupyter extensions, run every command above except the last one, and open the folder. Open a notebook, choose **Select Kernel** and pick the `.venv` environment.
 
 If the first cell reports `No module named 'ccarp_settings'`, the notebook was moved away from its helper file. Keep `ccarp_settings.py` in the same folder as the notebooks.
+
+## Call Claude yourself
+
+This part is optional, and each call costs money. The Lesson 1.2 notebook ends with examples that set up prompt caching, rate limits and a budget. Without a key, they show saved results.
+
+1. Install the two extra packages in the same environment: `python -m pip install -r notebooks/requirements-live.txt`. On Windows, start the command with `.\.venv\Scripts\python.exe`.
+2. In the `notebooks` folder, copy [.env.example](notebooks/.env.example) to a new file named `.env`. A file browser may hide names that start with a dot.
+3. In `.env`, put your key after `ANTHROPIC_API_KEY=` and change `CCARP_LIVE=0` to `CCARP_LIVE=1`. You can create a key in the [Claude Console](https://platform.claude.com/settings/keys). Set a low monthly spend limit there first.
+4. Open the Lesson 1.2 notebook, then restart the kernel and run all cells. Listing 1.2.6 should report the live mode.
+
+Keep `.env` private. Git ignores it in this repository. Never paste the key into a notebook, because a saved notebook keeps what you typed. To go back to saved results, change `CCARP_LIVE` to 0 and restart the kernel.
 
 ## Report a problem
 

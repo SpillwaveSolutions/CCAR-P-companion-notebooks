@@ -2,8 +2,8 @@ Copyright (c) 2026 Spillwave Solutions
 
 This study guide uses two licenses.
 
-1. Code. The code cells in the notebooks and their saved outputs, notebooks/ccarp_settings.py
-   and notebooks/requirements.txt use the MIT License, printed below.
+1. Code. The code cells in the notebooks and their saved outputs, notebooks/ccarp_settings.py,
+   and the requirements files and .env.example in notebooks/ use the MIT License, printed below.
 2. Text. All other content, including the explanations, practice questions and answers, uses the
    Creative Commons Attribution-NonCommercial 4.0 International license. The full text is in
    LICENSE-TEXT. You may share and adapt the text for noncommercial purposes if you credit
